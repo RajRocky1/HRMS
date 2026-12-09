@@ -1,0 +1,10 @@
+
+{
+  "expo": {
+    "name": "Guptha Offset Printers",
+    "slug": "guptha-offset-printers",
+    "experiments": {
+      "baseUrl": "/HRMS001"
+    }
+  }
+}
